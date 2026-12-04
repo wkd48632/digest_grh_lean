@@ -832,7 +832,6 @@ Lib.General.LinearAlgebra.AdelicRingDefs --> Lib.General.LinearAlgebra.ExtendCol
 Lib.General.LinearAlgebra.AdelicRingDefs --> Lib.General.Analysis.ZpowSum;
  
 Lib.General.LinearAlgebra.Base --> Mathlib;
-Lib.General.LinearAlgebra.Base --> -- erases these simp lemmas for every importer; the lemmas are only named in order to be erased;
  
 Lib.General.LinearAlgebra.BlockDiagonalDet --> Lib.DiscreteSeries.FlenstedJensen.PsiBasic;
  
