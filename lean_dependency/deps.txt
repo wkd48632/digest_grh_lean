@@ -1143,7 +1143,6 @@ Lib.General.LinearAlgebra.AdelicRingDefs
  
 Lib.General.LinearAlgebra.Base
 - Mathlib
-- -- erases these simp lemmas for every importer; the lemmas are only named in order to be erased
  
 Lib.General.LinearAlgebra.BlockDiagonalDet
 - Lib.DiscreteSeries.FlenstedJensen.PsiBasic
