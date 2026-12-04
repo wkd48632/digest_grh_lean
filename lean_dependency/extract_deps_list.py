@@ -17,7 +17,7 @@ def dfs(path):
             d = f.readlines()
         for line in d:
             if 'import' in line:
-                print(f'{path_to_lib_name(path)}--> {import_clause_to_lib_name(line)};')
+                print(f'{path_to_lib_name(path)} --> {import_clause_to_lib_name(line)};')
         print(' ')
 
 dfs('.')
